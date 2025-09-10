@@ -1,2 +1,5 @@
-# FullstackII_Eva_1
-AmbienteFest, es una web que ofrece servicios de proveedores a usuarios finales para eventos y fiestas
+Contenido:
+
+Proyecto Frontend de página Web AmbienteFest (página de venta de servicios para fiestas y eventos)
+Herramientas utilizadas: Js, Css, Html,VisualStudio,Bootstrap
+ERS del proyecto
